@@ -1,0 +1,2 @@
+# Stock-Market-Course-Covering-Charts-and-Candlesticks
+Starting your journey in the stock market in India can seem overwhelming, but learning how to start investing in the stock market India becomes much easier with the right guidance, especially through a stock market course covering charts and candlesticks. Understanding charts and candlestick patterns is essential for beginners as they reveal trends
